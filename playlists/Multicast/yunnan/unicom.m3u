@@ -1,0 +1,26 @@
+#EXTM3U
+# Source: https://github.com/xisohi/CHINA-IPTV
+#EXTINF:-1 tvg-name="云南都市" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="联通",云南都市
+rtp://225.0.1.88:5000
+#EXTINF:-1 tvg-name="云南少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%BA%91%E5%8D%97%E5%B0%91%E5%84%BF.png" group-title="联通",云南少儿
+rtp://225.0.1.92:5000
+#EXTINF:-1 tvg-name="云南影视" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%BA%91%E5%8D%97%E5%BD%B1%E8%A7%86.png" group-title="联通",云南影视
+rtp://225.0.1.80:5000
+#EXTINF:-1 tvg-name="康旅频道" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%BA%B7%E6%97%85%E9%A2%91%E9%81%93.png" group-title="联通",康旅频道
+rtp://225.0.1.91:5000
+#EXTINF:-1 tvg-name="湄澜国际" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B9%84%E6%BE%9C%E5%9B%BD%E9%99%85.png" group-title="联通",湄澜国际
+rtp://225.0.1.170:5000
+#EXTINF:-1 tvg-name="云南移动" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%BA%91%E5%8D%97%E7%A7%BB%E5%8A%A8.png" group-title="联通",云南移动
+rtp://225.0.1.143:5000
+#EXTINF:-1 tvg-name="云南娱乐" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%BA%91%E5%8D%97%E5%A8%B1%E4%B9%90.png" group-title="联通",云南娱乐
+rtp://225.0.1.81:5000
+#EXTINF:-1 tvg-name="昆明新闻" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%98%86%E6%98%8E%E6%96%B0%E9%97%BB.png" group-title="联通",昆明新闻
+rtp://238.123.50.70:8500
+#EXTINF:-1 tvg-name="昆明教育" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%98%86%E6%98%8E%E6%95%99%E8%82%B2.png" group-title="联通",昆明教育
+rtp://238.123.50.72:8508
+#EXTINF:-1 tvg-name="昆明春城" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%98%86%E6%98%8E%E6%98%A5%E5%9F%8E.png" group-title="联通",昆明春城
+rtp://238.123.50.75:8520
+#EXTINF:-1 tvg-name="昆明经济" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%98%86%E6%98%8E%E7%BB%8F%E6%B5%8E.png" group-title="联通",昆明经济
+rtp://238.123.50.71:8504
+#EXTINF:-1 tvg-name="昆明影视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%98%86%E6%98%8E%E5%BD%B1%E8%A7%86.png" group-title="联通",昆明影视
+rtp://238.123.50.74:8516

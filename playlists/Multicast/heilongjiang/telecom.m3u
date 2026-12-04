@@ -1,0 +1,4 @@
+#EXTM3U
+# Source: https://github.com/xisohi/CHINA-IPTV
+#EXTINF:-1 tvg-name="238.123.45.21:8080" tvg-logo="https://chinaiptv.pages.dev/logo/238.123.45.21%3A8080.png" group-title="其它",238.123.45.21:8080
+rtp://238.123.45.21:8080
