@@ -98,6 +98,16 @@ rtp://239.254.22.36:7000
 rtp://239.254.22.25:7000
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视",浙江卫视
 rtp://239.254.22.113:7000
+#EXTINF:-1 tvg-name="贵州卫视 4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%204K.png" group-title="卫视",贵州卫视 4K
+rtp://239.254.19.15:7000
+#EXTINF:-1 tvg-name="辽宁卫视 4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86%204K.png" group-title="卫视",辽宁卫视 4K
+rtp://239.254.19.17:7000
+#EXTINF:-1 tvg-name="天津卫视 4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%204K.png" group-title="卫视",天津卫视 4K
+rtp://239.254.19.16:7000
+#EXTINF:-1 tvg-name="重庆卫视 4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86%204K.png" group-title="卫视",重庆卫视 4K
+rtp://239.254.19.19:7000
+#EXTINF:-1 tvg-name="江西卫视 4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%204K.png" group-title="卫视",江西卫视 4K
+rtp://239.254.19.18:7000
 #EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="地方",北京纪实科教
 rtp://239.254.22.161:7000
 #EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="地方",北京KAKU少儿
