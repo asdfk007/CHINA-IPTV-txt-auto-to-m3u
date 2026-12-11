@@ -74,7 +74,7 @@
 | [Unicast/shandong/telecom.m3u](Unicast/shandong/telecom.m3u) | 379 |
 | [Unicast/shandong/unicom.m3u](Unicast/shandong/unicom.m3u) | 179 |
 | [Unicast/shanghai/mobile.m3u](Unicast/shanghai/mobile.m3u) | 100 |
-| [Unicast/shanghai/telecom.m3u](Unicast/shanghai/telecom.m3u) | 105 |
+| [Unicast/shanghai/telecom.m3u](Unicast/shanghai/telecom.m3u) | 110 |
 | [Unicast/shanghai/unicom.m3u](Unicast/shanghai/unicom.m3u) | 184 |
 | [Unicast/shanxi/mobile.m3u](Unicast/shanxi/mobile.m3u) | 265 |
 | [Unicast/shanxi/telecom.m3u](Unicast/shanxi/telecom.m3u) | 0 |
@@ -98,7 +98,7 @@
 | [Unicast/zhejiang/mobile.m3u](Unicast/zhejiang/mobile.m3u) | 180 |
 | [Unicast/zhejiang/telecom.m3u](Unicast/zhejiang/telecom.m3u) | 198 |
 | [Unicast/zhejiang/unicom.m3u](Unicast/zhejiang/unicom.m3u) | 207 |
-| [Unicast.m3u](Unicast.m3u) | 11821 |
+| [Unicast.m3u](Unicast.m3u) | 11826 |
 | [Multicast/anhui/mobile.m3u](Multicast/anhui/mobile.m3u) | 5 |
 | [Multicast/anhui/telecom.m3u](Multicast/anhui/telecom.m3u) | 263 |
 | [Multicast/anhui/unicom.m3u](Multicast/anhui/unicom.m3u) | 0 |
