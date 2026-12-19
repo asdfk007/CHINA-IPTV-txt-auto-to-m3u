@@ -330,6 +330,8 @@ http://61.136.172.236:9901/tsfile/live/0142_1.m3u8
 http://iptv.huuc.edu.cn/hls/cqhd.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="live / 卫视",重庆卫视
 http://101.35.240.114:88/live.php?id=重庆卫视
+#EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="live / 卫视",重庆卫视
+http://101.35.240.114:88/live.php?id=重庆卫视4K
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="live / 卫视",东方卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226898/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7E0uh4lyjjBCCN7TCq21vSIQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="live / 卫视",东方卫视
@@ -402,6 +404,8 @@ http://59.39.89.130:60901/tsfile/live/0125_15.m3u8?key=txiptv&playlive=1&authid=
 http://182.150.23.74:808/hls/26/index.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="live / 卫视",贵州卫视
 http://101.35.240.114:88/live.php?id=贵州卫视
+#EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="live / 卫视",贵州卫视
+http://101.35.240.114:88/live.php?id=贵州卫视4K
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="live / 卫视",海南卫视
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227029/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EEuBMjt2kLMD8fAO7QYER7Q%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="live / 卫视",海南卫视

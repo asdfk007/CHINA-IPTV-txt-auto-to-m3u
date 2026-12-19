@@ -199,8 +199,8 @@
 | [Multicast.m3u](Multicast.m3u) | 14350 |
 | [TV/channel_mapping.m3u](TV/channel_mapping.m3u) | 0 |
 | [TV/channel_mapping1.m3u](TV/channel_mapping1.m3u) | 0 |
-| [TV/live.m3u](TV/live.m3u) | 1213 |
+| [TV/live.m3u](TV/live.m3u) | 1215 |
 | [TV/moban.m3u](TV/moban.m3u) | 0 |
 | [TV/requirements.m3u](TV/requirements.m3u) | 0 |
 | [TV/sources.m3u](TV/sources.m3u) | 0 |
-| [TV.m3u](TV.m3u) | 1213 |
+| [TV.m3u](TV.m3u) | 1215 |
