@@ -13072,6 +13072,8 @@ http://39.135.140.104:6610/PLTV/88888888/224/3221225692/1/index.m3u8?fmt=ts2hls
 http://39.135.140.104:6610/PLTV/88888888/224/3221225734/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",重庆卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225612/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="重庆卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%864K.png" group-title="jiangxi/mobile / 卫视",重庆卫视4K
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226446/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",东方卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225659/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",东方卫视
@@ -13128,6 +13130,8 @@ http://39.135.140.104:6610/PLTV/88888888/224/3221225728/1/index.m3u8?fmt=ts2hls
 http://39.135.140.104:6610/PLTV/88888888/224/3221225735/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",贵州卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225483/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="贵州卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%864K.png" group-title="jiangxi/mobile / 卫视",贵州卫视4K
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226492/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",海南卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226212/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="海南卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",海南卫视
@@ -13218,6 +13222,8 @@ http://39.135.140.104:6610/PLTV/88888888/224/3221225746/1/index.m3u8?fmt=ts2hls3
 http://39.135.140.104:6610/PLTV/88888888/224/3221225705/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",江西卫视
 http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221225492/2/index.m3u8$IPV6
+#EXTINF:-1 tvg-name="江西卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%864K.png" group-title="jiangxi/mobile / 卫视",江西卫视4K
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226463/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",辽宁卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225696/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",辽宁卫视
@@ -13226,6 +13232,8 @@ http://39.135.140.104:6610/PLTV/88888888/224/3221225601/1/index.m3u8?fmt=ts2hls
 http://39.135.140.104:6610/PLTV/88888888/224/3221225696/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",辽宁卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225601/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="辽宁卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%864K.png" group-title="jiangxi/mobile / 卫视",辽宁卫视4K
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226489/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",内蒙古卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225667/index.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",内蒙古卫视
@@ -13310,6 +13318,8 @@ http://39.135.140.104:6610/PLTV/88888888/224/3221225698/1/index.m3u8?fmt=ts2hls
 http://39.135.140.104:6610/PLTV/88888888/224/3221225739/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",天津卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225485/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-name="天津卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%864K.png" group-title="jiangxi/mobile / 卫视",天津卫视4K
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226443/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",西藏卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225723/index.m3u8
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 卫视",西藏卫视
@@ -13362,17 +13372,19 @@ http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221225675/2/index.
 http://[2409:8087:3869:8021:1001::48]:6610/PLTV/88888910/224/3221225676/index.m3u8$IPV6
 #EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="jiangxi/mobile / 地方",北京纪实科教
 http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888910/224/3221225676/index.m3u8$IPV6
+#EXTINF:-1 tvg-name="北京纪实科教" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="jiangxi/mobile / 地方",北京纪实科教
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225676/index.m3u8
 #EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京KAKU少儿
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225677/index.m3u8
 #EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京KAKU少儿
 http://39.135.140.104:6610/PLTV/88888888/224/3221225677/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="北京kaku少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACkaku%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京kaku少儿
+#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京KAKU少儿
 http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226362/2/index.m3u8$IPV6
-#EXTINF:-1 tvg-name="北京kaku少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACkaku%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京kaku少儿
+#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京KAKU少儿
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226362/01.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="北京kaku少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACkaku%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京kaku少儿
+#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京KAKU少儿
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225677/01.m3u8
-#EXTINF:-1 tvg-name="北京kaku少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACkaku%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京kaku少儿
+#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="jiangxi/mobile / 地方",北京KAKU少儿
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226360/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="jiangxi/mobile / 地方",哈哈炫动
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225720/index.m3u8
@@ -13380,13 +13392,13 @@ http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225720/index.m3u8
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225560/01.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="jiangxi/mobile / 地方",哈哈炫动
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225720/01.m3u8
-#EXTINF:-1 tvg-name="纪实人文" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="jiangxi/mobile / 地方",纪实人文
+#EXTINF:-1 tvg-name="上海纪实人文" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%8A%E6%B5%B7%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="jiangxi/mobile / 地方",上海纪实人文
 http://39.135.140.104:6610/PLTV/88888888/224/3221225654/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="纪实人文" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="jiangxi/mobile / 地方",纪实人文
+#EXTINF:-1 tvg-name="上海纪实人文" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%8A%E6%B5%B7%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="jiangxi/mobile / 地方",上海纪实人文
 http://39.135.140.104:6610/PLTV/88888888/224/3221225609/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="纪实人文" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="jiangxi/mobile / 地方",纪实人文
+#EXTINF:-1 tvg-name="上海纪实人文" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%8A%E6%B5%B7%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="jiangxi/mobile / 地方",上海纪实人文
 http://39.135.140.104:6610/PLTV/88888888/224/3221225655/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="纪实人文" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="jiangxi/mobile / 地方",纪实人文
+#EXTINF:-1 tvg-name="上海纪实人文" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%8A%E6%B5%B7%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="jiangxi/mobile / 地方",上海纪实人文
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225655/index.m3u8
 #EXTINF:-1 tvg-name="东南卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 地方",东南卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225585/index.m3u8?fmt=ts2hls
@@ -13402,11 +13414,11 @@ http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226199/index.m3u8
 http://39.135.140.104:6610/PLTV/88888888/224/3221226199/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="厦门卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 地方",厦门卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226375/01.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="jiangxi/mobile / 地方",嘉佳卡通
+#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="jiangxi/mobile / 地方",广东嘉佳卡通
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226193/index.m3u8
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="jiangxi/mobile / 地方",嘉佳卡通
+#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="jiangxi/mobile / 地方",广东嘉佳卡通
 http://39.135.140.104:6610/PLTV/88888888/224/3221226193/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="jiangxi/mobile / 地方",嘉佳卡通
+#EXTINF:-1 tvg-name="广东嘉佳卡通" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B9%BF%E4%B8%9C%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="jiangxi/mobile / 地方",广东嘉佳卡通
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226193/01.m3u8
 #EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="jiangxi/mobile / 地方",大湾区卫视
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226203/index.m3u8
@@ -13704,8 +13716,6 @@ http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226359/2/index.
 http://39.135.140.104:6610/PLTV/88888888/224/3221226202/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="东北热剧" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E5%8C%97%E7%83%AD%E5%89%A7.png" group-title="jiangxi/mobile / 其它",东北热剧
 http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226202/01.m3u8
-#EXTINF:-1 tvg-name="冬奥纪实" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%86%AC%E5%A5%A5%E7%BA%AA%E5%AE%9E.png" group-title="jiangxi/mobile / 其它",冬奥纪实
-http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225676/index.m3u8
 #EXTINF:-1 tvg-name="动画世界" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8A%A8%E7%94%BB%E4%B8%96%E7%95%8C.png" group-title="jiangxi/mobile / 其它",动画世界
 http://39.135.140.104:6610/PLTV/88888888/224/3221226272/1/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="动画世界" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8A%A8%E7%94%BB%E4%B8%96%E7%95%8C.png" group-title="jiangxi/mobile / 其它",动画世界

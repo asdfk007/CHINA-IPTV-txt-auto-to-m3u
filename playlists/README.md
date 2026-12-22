@@ -49,7 +49,7 @@
 | [Unicast/jiangsu/mobile.m3u](Unicast/jiangsu/mobile.m3u) | 608 |
 | [Unicast/jiangsu/telecom.m3u](Unicast/jiangsu/telecom.m3u) | 0 |
 | [Unicast/jiangsu/unicom.m3u](Unicast/jiangsu/unicom.m3u) | 156 |
-| [Unicast/jiangxi/mobile.m3u](Unicast/jiangxi/mobile.m3u) | 653 |
+| [Unicast/jiangxi/mobile.m3u](Unicast/jiangxi/mobile.m3u) | 658 |
 | [Unicast/jiangxi/telecom.m3u](Unicast/jiangxi/telecom.m3u) | 192 |
 | [Unicast/jiangxi/unicom.m3u](Unicast/jiangxi/unicom.m3u) | 202 |
 | [Unicast/jilin/mobile.m3u](Unicast/jilin/mobile.m3u) | 0 |
@@ -101,7 +101,7 @@
 | [Unicast/zhejiang/mobile.m3u](Unicast/zhejiang/mobile.m3u) | 181 |
 | [Unicast/zhejiang/telecom.m3u](Unicast/zhejiang/telecom.m3u) | 198 |
 | [Unicast/zhejiang/unicom.m3u](Unicast/zhejiang/unicom.m3u) | 207 |
-| [Unicast.m3u](Unicast.m3u) | 12521 |
+| [Unicast.m3u](Unicast.m3u) | 12526 |
 | [Multicast/anhui/mobile.m3u](Multicast/anhui/mobile.m3u) | 5 |
 | [Multicast/anhui/telecom.m3u](Multicast/anhui/telecom.m3u) | 263 |
 | [Multicast/anhui/unicom.m3u](Multicast/anhui/unicom.m3u) | 0 |
