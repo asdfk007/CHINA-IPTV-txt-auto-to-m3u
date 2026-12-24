@@ -32,18 +32,26 @@ http://10.223.3.189/PLTV/88888888/224/3221225891/1000010000000006000000000155869
 http://10.223.3.189/PLTV/88888888/224/3221226035/10000100000000060000000002233162_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~Oj_dD5Fl_2zkibVZIDn6Ig~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://chinaiptv.pages.dev/logo/CCTV17.png" group-title="央视",CCTV17
 http://10.223.3.189/PLTV/88888888/224/3221225892/10000100000000060000000001558692_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~LUyTo-TPEVpOnHp8dZ3GbA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://chinaiptv.pages.dev/logo/CGTN.png" group-title="央视",CGTN
+http://10.223.3.189/PLTV/88888888/224/3221225652/10000100000000060000000000012463_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~A-5GIYsrbJQWqWx6r_8O1Q~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="卫视",安徽卫视
 http://10.223.3.189/PLTV/88888888/224/3221225796/10000100000000060000000001020089_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~q3KfBrIn3qZS5FcnuGhf5w~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="卫视",北京卫视
 http://10.223.3.189/PLTV/88888888/224/3221225684/10000100000000060000000000012484_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~O6WJVnJ0rmGSDirQceW_2Q~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="北京卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" group-title="卫视",北京卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226077/468105442.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~WxDfwuV8iBdtR2-OHK-1Dg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="重庆卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="卫视",重庆卫视
 http://10.223.3.189/PLTV/88888888/224/3221225803/10000100000000060000000001020098_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~Tt5M1LxuM_YtBqcS5g7Muw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="卫视",东方卫视
 http://10.223.3.189/PLTV/88888888/224/3221225699/10000100000000060000000000013594_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~xdGburiPn7SkpFEqvhsNPw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="东方卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864K.png" group-title="卫视",东方卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226102/489730698.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~rUl2pThfZcnAVu1vsK5vJA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="卫视",甘肃卫视
 http://10.223.3.189/PLTV/88888888/224/3221225928/10000100000000060000000002015038_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~Lyx-pPUbUg_vUIL3SnouWA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="广东卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="卫视",广东卫视
 http://10.223.3.189/PLTV/88888888/224/3221225680/10000100000000060000000000012490_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~51T0F68c-iGwmAqtYoGwmw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="广东卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="卫视",广东卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226079/478278185.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~_cJZimYBqjuqZZTaLwavXw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="广西卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",广西卫视
 http://10.223.3.189/PLTV/88888888/224/3221225885/10000100000000060000000001558310_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~qpo5Xn8neNMhXwXFL8AWXg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="贵州卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="卫视",贵州卫视
@@ -60,10 +68,14 @@ http://10.223.3.189/PLTV/88888888/224/3221225682/1000010000000006000000000001248
 http://10.223.3.189/PLTV/88888888/224/3221225683/10000100000000060000000000012487_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~trHC6Ht0q08gWhCFklPPZw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",湖南卫视
 http://10.223.3.189/PLTV/88888888/224/3221225685/10000100000000060000000000012483_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~56V5TkueA7dU3RqeLWr8eg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="湖南卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png" group-title="卫视",湖南卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226110/490475545.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~ZVrrDytY0Hy47cxokrKViA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="吉林卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视",吉林卫视
 http://10.223.3.189/PLTV/88888888/224/3221225886/10000100000000060000000001558313_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~cersjfO9Tqmurne3oG9zfQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视",江苏卫视
 http://10.223.3.189/PLTV/88888888/224/3221225686/10000100000000060000000000012480_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~kDPnCLQe3-znDgIV3zrDYw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="江苏卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864K.png" group-title="卫视",江苏卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226095/490001346.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~l0I0ZqPwgTBHfqndxzeGMw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",江西卫视
 http://10.223.3.189/PLTV/88888888/224/3221225798/10000100000000060000000001020091_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~X1FBGnXP76wY8febe9rAeA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="辽宁卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="卫视",辽宁卫视
@@ -74,14 +86,20 @@ http://10.223.3.189/PLTV/88888888/224/3221226100/479183926.smil/index.m3u8?fmt=t
 http://10.223.3.189/PLTV/88888888/224/3221226051/384799278.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~ykfSTjGyEi5t1DL1Jc_JcQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="卫视",山东卫视
 http://10.223.3.189/PLTV/88888888/224/3221225679/10000100000000060000000000012491_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~goF7kV_7DtN-0aDO4XF6Sg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="山东卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="卫视",山东卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226097/490001333.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~NjpNaZT2QmhqByNy1mlKlQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",山西卫视
 http://10.223.3.189/PLTV/88888888/224/3221226096/470520609.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~PH2d4dA-KTChb1-48j7uKA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="陕西卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="卫视",陕西卫视
 http://10.223.3.189/PLTV/88888888/224/3221226106/490006835.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~-3m64ZwBzfa46YfreA8RAw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="深圳卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="卫视",深圳卫视
 http://10.223.3.189/PLTV/88888888/224/3221225681/10000100000000060000000000012489_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~IjoppW-NWlBDKBLtqD4yeA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="深圳卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" group-title="卫视",深圳卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226081/478282642.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~24igF6tH0_vi2PS6iRoZJQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="四川卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="卫视",四川卫视
 http://10.223.3.189/PLTV/88888888/224/3221225802/10000100000000060000000001020097_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~MzIgi54ixMow9mNIXlgcSw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="四川卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864K.png" group-title="卫视",四川卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226108/490001353.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~CrnpSp1lk-RBeE9yfMW3PA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="天津卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="卫视",天津卫视
 http://10.223.3.189/PLTV/88888888/224/3221225797/10000100000000060000000001020090_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~4W7BLO_uiKPKYubmYHN50w~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视",西藏卫视
@@ -92,7 +110,9 @@ http://10.223.3.189/PLTV/88888888/224/3221226089/489730515.smil/index.m3u8?fmt=t
 http://10.223.3.189/PLTV/88888888/224/3221225884/10000100000000060000000001558311_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~eTS0NnKlYwYjZZ1GhCzUuw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="浙江卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视",浙江卫视
 http://10.223.3.189/PLTV/88888888/224/3221225687/10000100000000060000000000012479_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~_MLqpTHliL15S9AyE1t0nA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="北京kaku少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACkaku%E5%B0%91%E5%84%BF.png" group-title="地方",北京kaku少儿
+#EXTINF:-1 tvg-name="浙江卫视4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864K.png" group-title="卫视",浙江卫视4K
+http://10.223.3.189/PLTV/88888888/224/3221226093/490475539.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~Re_MYZbyH4_593_g9t-TmA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="北京KAKU少儿" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%ACKAKU%E5%B0%91%E5%84%BF.png" group-title="地方",北京KAKU少儿
 http://10.223.3.189/PLTV/88888888/224/3221225914/10000100000000060000000001656989_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~rmDM8Cye_afpAls9ALT8zg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="东方影视" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E5%BD%B1%E8%A7%86.png" group-title="地方",东方影视
 http://10.223.3.189/PLTV/88888888/224/3221225690/10000100000000060000000000012476_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~E4ZfeyZ9u9gPGjm42WuPXg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
@@ -128,16 +148,12 @@ http://10.223.3.189/PLTV/88888888/224/3221226080/409864278.smil/index.m3u8?fmt=t
 http://10.223.3.189/PLTV/88888888/224/3221225910/10000100000000060000000000287434_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~OmFw6UWqvODjLcLfbB8C2A~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="CETV4" tvg-logo="https://chinaiptv.pages.dev/logo/CETV4.png" group-title="教育",CETV4
 http://10.223.3.189/PLTV/88888888/224/3221226037/10000100000000060000000002233119_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~b3bEV26shHtb85eJidfbKw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="北京超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8C%97%E4%BA%AC%E8%B6%85%E9%AB%98.png" group-title="其它",北京超高
-http://10.223.3.189/PLTV/88888888/224/3221226077/468105442.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~WxDfwuV8iBdtR2-OHK-1Dg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="兵器科技" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="其它",兵器科技
 http://10.223.3.189/PLTV/88888888/224/3221226057/409864176.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~ZbwWHF2j74NumQ_W2isqhQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="导视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%AF%BC%E8%A7%86.png" group-title="其它",导视
 http://10.223.3.189/PLTV/88888888/224/3221225815/10000100000000060000000001110951_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~03iRGEn35lj5HsdRyjX6RA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="第一剧场" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" group-title="其它",第一剧场
 http://10.223.3.189/PLTV/88888888/224/3221226076/409864199.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~QnvpXHWNfcXd-SgW4Ux6Ig~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="东方超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E8%B6%85%E9%AB%98.png" group-title="其它",东方超高
-http://10.223.3.189/PLTV/88888888/224/3221226102/489730698.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~rUl2pThfZcnAVu1vsK5vJA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="东方购物1" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E8%B4%AD%E7%89%A91.png" group-title="其它",东方购物1
 http://10.223.3.189/PLTV/88888888/224/3221225816/10000100000000060000000001128677_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~NDUzUWLGUKSFNAQD2hVbCg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="东方购物2" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%9C%E6%96%B9%E8%B4%AD%E7%89%A92.png" group-title="其它",东方购物2
@@ -160,17 +176,15 @@ http://10.223.3.189/PLTV/88888888/224/3221226061/409864256.smil/index.m3u8?fmt=t
 http://10.223.3.189/PLTV/88888888/224/3221226055/409862925.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~vVxWT2Y0-4pKY3jzMUXa5g~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="高尔夫网球" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="其它",高尔夫网球
 http://10.223.3.189/PLTV/88888888/224/3221226059/409863988.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~ILZXEPdWxfS6dF93xRtCXA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="广东超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B9%BF%E4%B8%9C%E8%B6%85%E9%AB%98.png" group-title="其它",广东超高
-http://10.223.3.189/PLTV/88888888/224/3221226079/478278185.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~_cJZimYBqjuqZZTaLwavXw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="国视英语" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%9B%BD%E8%A7%86%E8%8B%B1%E8%AF%AD.png" group-title="其它",国视英语
-http://10.223.3.189/PLTV/88888888/224/3221225652/10000100000000060000000000012463_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~A-5GIYsrbJQWqWx6r_8O1Q~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="好享购物" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A5%BD%E4%BA%AB%E8%B4%AD%E7%89%A9.png" group-title="其它",好享购物
 http://10.223.3.189/PLTV/88888888/224/3221225901/10000100000000060000000001580142_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~Z0r-qNl7MMR8VpFp-a81YQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="湖南超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B9%96%E5%8D%97%E8%B6%85%E9%AB%98.png" group-title="其它",湖南超高
-http://10.223.3.189/PLTV/88888888/224/3221226110/490475545.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~ZVrrDytY0Hy47cxokrKViA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="怀旧剧场" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="其它",怀旧剧场
 http://10.223.3.189/PLTV/88888888/224/3221226074/409864188.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~eabncPlDH9aX2GZru7rH3Q~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="欢笑超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%AC%A2%E7%AC%91%E8%B6%85%E9%AB%98.png" group-title="其它",欢笑超高
+#EXTINF:-1 tvg-name="直播室01" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%9B%B4%E6%92%AD%E5%AE%A401.png" group-title="其它",直播室01
+http://10.223.3.189/PLTV/88888888/224/3221225623/10000100000000060000000000012567_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~lkAtDzXRb_OXHbxdt1_DdQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="直播室02" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%9B%B4%E6%92%AD%E5%AE%A402.png" group-title="其它",直播室02
+http://10.223.3.189/PLTV/88888888/224/3221225622/10000100000000060000000000012568_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~oOghvelXfRJY9CCws8Sr7Q~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="欢笑4K" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%AC%A2%E7%AC%914K.png" group-title="其它",欢笑4K
 http://10.223.3.189/PLTV/88888888/224/3221226073/466914514.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~otkYKTW34HFqrWEun6C2og~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="欢笑剧场" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%AC%A2%E7%AC%91%E5%89%A7%E5%9C%BA.png" group-title="其它",欢笑剧场
 http://10.223.3.189/PLTV/88888888/224/3221225852/10000100000000060000000001138697_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~MspIVsV8jNs0e25DMLkwSg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
@@ -178,8 +192,6 @@ http://10.223.3.189/PLTV/88888888/224/3221225852/1000010000000006000000000113869
 http://10.223.3.189/PLTV/88888888/224/3221225927/10000100000000060000000002014694_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~4xwLNouGcVHKYTuTiijBsA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="家庭影院" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="其它",家庭影院
 http://10.223.3.189/PLTV/88888888/224/3221226067/409872687.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~Az4WXmRUyh2SE3QnRN1UJw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="江苏超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B1%9F%E8%8B%8F%E8%B6%85%E9%AB%98.png" group-title="其它",江苏超高
-http://10.223.3.189/PLTV/88888888/224/3221226095/490001346.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~l0I0ZqPwgTBHfqndxzeGMw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="金色学堂" tvg-logo="https://chinaiptv.pages.dev/logo/%E9%87%91%E8%89%B2%E5%AD%A6%E5%A0%82.png" group-title="其它",金色学堂
 http://10.223.3.189/PLTV/88888888/224/3221225843/10000100000000060000000001128720_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~_w76tjg2izcEJGiQfVlnEA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="卡酷卡通" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%8D%A1%E9%85%B7%E5%8D%A1%E9%80%9A.png" group-title="其它",卡酷卡通
@@ -190,36 +202,24 @@ http://10.223.3.189/PLTV/88888888/224/3221225898/1000010000000006000000000158016
 http://10.223.3.189/PLTV/88888888/224/3221225849/10000100000000060000000001128723_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~bSwYATabhfOg4pbBuaxA3g~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="女性时尚" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="其它",女性时尚
 http://10.223.3.189/PLTV/88888888/224/3221226072/409863977.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~3sszlLUVZz-Q2UUfvEJuwQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="山东超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B1%B1%E4%B8%9C%E8%B6%85%E9%AB%98.png" group-title="其它",山东超高
-http://10.223.3.189/PLTV/88888888/224/3221226097/490001333.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~NjpNaZT2QmhqByNy1mlKlQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="深圳超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B7%B1%E5%9C%B3%E8%B6%85%E9%AB%98.png" group-title="其它",深圳超高
-http://10.223.3.189/PLTV/88888888/224/3221226081/478282642.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~24igF6tH0_vi2PS6iRoZJQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="生活时尚" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="其它",生活时尚
 http://10.223.3.189/PLTV/88888888/224/3221225848/10000100000000060000000001128722_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~ypizpJKRocQZBq6vZZt3nw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="世界地理" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="其它",世界地理
 http://10.223.3.189/PLTV/88888888/224/3221226070/409863966.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~ACcQCFBF1E3kUpCtcQzzWA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="四川超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%9B%9B%E5%B7%9D%E8%B6%85%E9%AB%98.png" group-title="其它",四川超高
-http://10.223.3.189/PLTV/88888888/224/3221226108/490001353.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~CrnpSp1lk-RBeE9yfMW3PA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="文化精品" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png" group-title="其它",文化精品
 http://10.223.3.189/PLTV/88888888/224/3221226078/409864267.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~QWiFHLT4hEWYRa1TOxVKOA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="央广购物" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A4%AE%E5%B9%BF%E8%B4%AD%E7%89%A9.png" group-title="其它",央广购物
 http://10.223.3.189/PLTV/88888888/224/3221226040/10000100000000060000000002359348_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~g8WET5y79v_MKWT2ZQSm8w~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="央视超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A4%AE%E8%A7%86%E8%B6%85%E9%AB%98.png" group-title="其它",央视超高
-http://10.223.3.189/PLTV/88888888/224/3221226071/466911348.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~pFq4lIQggmKrG-RsGKduvA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="央视台球" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="其它",央视台球
 http://10.223.3.189/PLTV/88888888/224/3221226068/409863955.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~9DwXMRPfmPxQGGQcqRiDSQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="影迷电影" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="其它",影迷电影
 http://10.223.3.189/PLTV/88888888/224/3221226053/409862914.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~XHlPfMk4JsFjnSy22n0AQA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="游戏风云" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png" group-title="其它",游戏风云
 http://10.223.3.189/PLTV/88888888/224/3221225846/10000100000000060000000001128719_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~g1Wf3o3nbS0y6KXcMHQTTg~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="浙江超高" tvg-logo="https://chinaiptv.pages.dev/logo/%E6%B5%99%E6%B1%9F%E8%B6%85%E9%AB%98.png" group-title="其它",浙江超高
-http://10.223.3.189/PLTV/88888888/224/3221226093/490475539.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~Re_MYZbyH4_593_g9t-TmA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="直播室01" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%9B%B4%E6%92%AD%E5%AE%A401.png" group-title="其它",直播室01
-http://10.223.3.189/PLTV/88888888/224/3221225623/10000100000000060000000000012567_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~lkAtDzXRb_OXHbxdt1_DdQ~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
-#EXTINF:-1 tvg-name="直播室02" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%9B%B4%E6%92%AD%E5%AE%A402.png" group-title="其它",直播室02
-http://10.223.3.189/PLTV/88888888/224/3221225622/10000100000000060000000000012568_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~oOghvelXfRJY9CCws8Sr7Q~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="直播室03" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%9B%B4%E6%92%AD%E5%AE%A403.png" group-title="其它",直播室03
 http://10.223.3.189/PLTV/88888888/224/3221225621/10000100000000060000000000012569_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~tc0UlX31RrIWA_EF40Edlw~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
+#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://chinaiptv.pages.dev/logo/CCTV4K.png" group-title="其它",CCTV4K
+http://10.223.3.189/PLTV/88888888/224/3221226071/466911348.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~pFq4lIQggmKrG-RsGKduvA~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="直播室04" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%9B%B4%E6%92%AD%E5%AE%A404.png" group-title="其它",直播室04
 http://10.223.3.189/PLTV/88888888/224/3221225620/10000100000000060000000000012570_0.smil/index.m3u8?fmt=ts2hls&accountinfo=~~V2.0~foMMBm_6jTdor8ba3DMhog~GBgYt2G4g3mp1H7Khhun9o6Zuj3ZkcZIB_HquE1b4VEarRFWx1w4xcRrXpOi2MxRI2bJNcVCpNQZiqYy2TQFYgBt4on5bTDSw95vyOkgHqI~,&tenantId
 #EXTINF:-1 tvg-name="直播室05" tvg-logo="https://chinaiptv.pages.dev/logo/%E7%9B%B4%E6%92%AD%E5%AE%A405.png" group-title="其它",直播室05
