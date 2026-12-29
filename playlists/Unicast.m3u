@@ -20906,7 +20906,7 @@ http://150.138.8.143/00/SNM/CHANNEL00001018/index.m3u8
 http://150.138.8.143/00/SNM/CHANNEL00001113/index.m3u8
 #EXTINF:-1 tvg-name="中国交通" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%AD%E5%9B%BD%E4%BA%A4%E9%80%9A.png" group-title="shandong/telecom / 其它",中国交通
 http://150.138.8.143/00/SNM/CHANNEL00000073/index.m3u8
-#EXTINF:-1 tvg-name="中国交通" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%AD%E5%9B%BD%E4%BA%A4%E9%80%9A.png" group-title="shandong/telecom / 其它",中国交通
+#EXTINF:-1 tvg-name="山西卫视" tvg-logo="https://chinaiptv.pages.dev/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="shandong/telecom / 其它",山西卫视
 http://150.138.8.143/00/SNM/CHANNEL00004000/index.m3u8
 #EXTINF:-1 tvg-name="中国交通" tvg-logo="https://chinaiptv.pages.dev/logo/%E4%B8%AD%E5%9B%BD%E4%BA%A4%E9%80%9A.png" group-title="shandong/telecom / 其它",中国交通
 http://150.138.8.143/00/SNM/CHANNEL10000073/index.m3u8

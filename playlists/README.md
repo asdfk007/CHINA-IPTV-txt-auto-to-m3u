@@ -111,7 +111,7 @@
 | [Multicast/beijing/unicom(备）.m3u](Multicast/beijing/unicom%28%E5%A4%87%EF%BC%89.m3u) | 313 |
 | [Multicast/beijing/unicom.m3u](Multicast/beijing/unicom.m3u) | 81 |
 | [Multicast/chongqing/mobile.m3u](Multicast/chongqing/mobile.m3u) | 204 |
-| [Multicast/chongqing/telecom.m3u](Multicast/chongqing/telecom.m3u) | 162 |
+| [Multicast/chongqing/telecom.m3u](Multicast/chongqing/telecom.m3u) | 231 |
 | [Multicast/chongqing/unicom.m3u](Multicast/chongqing/unicom.m3u) | 217 |
 | [Multicast/fujian/mobile.m3u](Multicast/fujian/mobile.m3u) | 1 |
 | [Multicast/fujian/telecom.m3u](Multicast/fujian/telecom.m3u) | 269 |
@@ -204,7 +204,7 @@
 | [Multicast/zhejiang/mobile.m3u](Multicast/zhejiang/mobile.m3u) | 0 |
 | [Multicast/zhejiang/telecom.m3u](Multicast/zhejiang/telecom.m3u) | 206 |
 | [Multicast/zhejiang/unicom.m3u](Multicast/zhejiang/unicom.m3u) | 0 |
-| [Multicast.m3u](Multicast.m3u) | 15356 |
+| [Multicast.m3u](Multicast.m3u) | 15425 |
 | [TV/channel_mapping.m3u](TV/channel_mapping.m3u) | 0 |
 | [TV/channel_mapping1.m3u](TV/channel_mapping1.m3u) | 0 |
 | [TV/live.m3u](TV/live.m3u) | 1303 |
