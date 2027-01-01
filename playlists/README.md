@@ -175,7 +175,7 @@
 | [Multicast/shandong/mobile.m3u](Multicast/shandong/mobile.m3u) | 36 |
 | [Multicast/shandong/telecom.m3u](Multicast/shandong/telecom.m3u) | 357 |
 | [Multicast/shandong/unicom.m3u](Multicast/shandong/unicom.m3u) | 515 |
-| [Multicast/shanghai/mobile.m3u](Multicast/shanghai/mobile.m3u) | 168 |
+| [Multicast/shanghai/mobile.m3u](Multicast/shanghai/mobile.m3u) | 207 |
 | [Multicast/shanghai/telecom.m3u](Multicast/shanghai/telecom.m3u) | 331 |
 | [Multicast/shanghai/unicom.m3u](Multicast/shanghai/unicom.m3u) | 187 |
 | [Multicast/shanxi/mobile.m3u](Multicast/shanxi/mobile.m3u) | 223 |
@@ -204,7 +204,7 @@
 | [Multicast/zhejiang/mobile.m3u](Multicast/zhejiang/mobile.m3u) | 0 |
 | [Multicast/zhejiang/telecom.m3u](Multicast/zhejiang/telecom.m3u) | 363 |
 | [Multicast/zhejiang/unicom.m3u](Multicast/zhejiang/unicom.m3u) | 0 |
-| [Multicast.m3u](Multicast.m3u) | 19124 |
+| [Multicast.m3u](Multicast.m3u) | 19163 |
 | [TV/channel_mapping.m3u](TV/channel_mapping.m3u) | 0 |
 | [TV/channel_mapping1.m3u](TV/channel_mapping1.m3u) | 0 |
 | [TV/live.m3u](TV/live.m3u) | 1288 |
